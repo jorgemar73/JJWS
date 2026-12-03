@@ -1,0 +1,8 @@
+{
+  "ruleset_id": "local-example",
+  "version": "0.0.1",
+  "status": "EXAMPLE_NOT_APPROVED",
+  "weight_unit": "kg",
+  "categories": [],
+  "note": "Replace with an organizer-approved ruleset. This file contains no official competition limits."
+}

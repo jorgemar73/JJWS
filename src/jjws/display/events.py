@@ -1,0 +1,1 @@
+"""Server-Sent Events publisher placeholder for one-way display updates."""

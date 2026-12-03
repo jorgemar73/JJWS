@@ -1,0 +1,1 @@
+"""Package manifest and integrity-check placeholder."""

@@ -1,0 +1,1 @@
+"""Privacy and data-minimization helpers placeholder."""

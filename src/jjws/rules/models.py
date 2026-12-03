@@ -1,0 +1,1 @@
+"""Versioned competition-rule domain models placeholder."""
