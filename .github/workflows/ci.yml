@@ -1,0 +1,24 @@
+# Runs the same quality gate on Linux (development) and Windows (tournament computers).
+# NOTE: written but not yet executed; the first run on GitHub may need small adjustments.
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  quality:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy
+      - run: pytest -q

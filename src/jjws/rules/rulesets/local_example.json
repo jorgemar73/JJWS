@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "status": "EXAMPLE_NOT_APPROVED",
   "weight_unit": "kg",
+  "weigh_in_attire": "shorts_and_shirt_without_gi",
   "categories": [],
   "note": "Replace with an organizer-approved ruleset. This file contains no official competition limits."
 }

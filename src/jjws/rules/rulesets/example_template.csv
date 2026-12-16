@@ -1,0 +1,6 @@
+category,sex,age_min,age_max,belts,modality,class_name,upper_limit
+EXAMPLE ONLY - Adult Female,female,18,29,white;blue;purple,no_gi,Up to 48.00,48.00
+EXAMPLE ONLY - Adult Female,female,18,29,white;blue;purple,no_gi,Up to 52.00,52.00
+EXAMPLE ONLY - Adult Female,female,18,29,white;blue;purple,no_gi,Up to 57.00,57.00
+EXAMPLE ONLY - Adult Female,female,18,29,white;blue;purple,no_gi,Up to 60.00,60.00
+EXAMPLE ONLY - Adult Female,female,18,29,white;blue;purple,no_gi,Over 60.00,
